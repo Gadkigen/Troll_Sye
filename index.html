@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gad Kigen — Computer Science student, aspiring software developer and cybersecurity enthusiast.">
+  <title>Gad Kigen | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Gad<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a><a href="#about">About</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#journey">Journey</a><a href="#contact" class="nav-contact">Contact me</a>
+      </div>
+      <button class="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+          <p class="hello">Hello, I'm</p>
+          <h1>Gad <span>Kigen</span></h1>
+          <h2>Computer Science Student <span class="divider">|</span> <span id="typed-role">Aspiring Software Developer</span></h2>
+          <p class="hero-description">I build practical digital solutions, explore how technology works, and turn ideas into useful applications. I'm continually developing my skills in software development and cybersecurity.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="mailto:your.email@example.com">Email ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-placeholder">
+              <img src="images/gad-profile.jpg" alt="Gad Kigen">
+          </div>
+          <div class="floating-chip chip-top">⌘ &nbsp; Build</div>
+          <div class="floating-chip chip-bottom">✦ &nbsp; Learn · Create · Improve</div>
+          <div class="visual-caption"><span class="status-dot"></span> Based in Kenya</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me</span></h2><p class="section-lead">Curious by nature. Practical by approach. Always learning.</p></div>
+        <div class="about-grid">
+          <div class="about-mark"><span>GK</span><p>Curiosity drives<br>what I create.</p></div>
+          <div class="about-content">
+            <h3>Turning curiosity into practical skills.</h3>
+            <p>I'm a Computer Science student with a strong interest in software development, web technologies, and cybersecurity. I enjoy learning by building projects, solving problems, and understanding how systems work behind the scenes.</p>
+            <p>My goal is to grow into a skilled technology professional who creates reliable, useful, and thoughtful digital solutions. I'm open to internships, collaborations, and opportunities to learn from experienced developers.</p>
+            <div class="about-facts">
+              <div><strong>01</strong><span>Build through practice</span></div>
+              <div><strong>02</strong><span>Keep learning</span></div>
+              <div><strong>03</strong><span>Solve real problems</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>Technical <span>toolkit</span></h2><p class="section-lead">Technologies and tools I've been learning and using in my projects.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p></article>
+          <article class="skill-card"><div class="skill-icon">⚙</div><h3>Backend & Programming</h3><p>Python · Node.js · Express · Flask</p></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>Databases</h3><p>MySQL · Supabase · JSON</p></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Cybersecurity</h3><p>Kali Linux · Nmap · Wireshark</p></article>
+          <article class="skill-card"><div class="skill-icon">◈</div><h3>Tools & Workflow</h3><p>Git · GitHub · VS Code</p></article>
+          <article class="skill-card"><div class="skill-icon">◇</div><h3>Currently exploring</h3><p>Networking · Ethical hacking · Secure development</p></article>
+        </div>
+        <p class="small-note"></p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span>projects</span></h2><p class="section-lead">A few projects showing different areas of technology I've explored through hands-on practice.</p></div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image project-carplug">
+                <span class="project-state">FEATURED PROJECT</span>
+
+                <video class="project-media" controls preload="metadata"
+                      poster="images/car-plug.jpg">
+                    <source src="videos/car-plug-demo.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                </video>
+            </div>
+            <div class="project-info"><h3>Car Plug — Car Showroom Website</h3><p>A digital car showroom designed to showcase vehicles for sale. Visitors can explore available cars, view key vehicle details, and find a vehicle that fits their needs.</p><div class="tags"><span>Web Development</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-actions"><a class="code-link" href="https://github.com/" target="_blank" rel="noreferrer">⌘ &nbsp; Code</a><a class="demo-link disabled" href="#contact" aria-label="Add Car Plug live demo link when available">↗ &nbsp; Live Demo</a></div></div>
+          </article>
+          <article class="project-card">
+
+              <div class="project-image project-gadcollege">
+                  <span class="project-state">FEATURED PROJECT</span>
+
+                  <video class="project-media" controls preload="metadata"
+                        poster="images/gad-tech-college.jpg">
+                      <source src="videos/gad-tech-college-demo.mp4" type="video/mp4">
+                      Your browser does not support video playback.
+                  </video>
+              </div>
+
+              <div class="project-info">
+                  <h3>Gad Tech College</h3>
+
+                  <p>
+                      An online learning platform designed to teach people programming.
+                      It aims to help beginners develop practical coding skills through
+                      accessible learning content, structured courses and hands-on
+                      programming lessons.
+                  </p>
+
+                  <div class="tags">
+                      <span>Education</span>
+                      <span>Programming</span>
+                      <span>Web Development</span>
+                  </div>
+
+                  <div class="project-actions">
+                      <a class="code-link" href="https://github.com/" target="_blank" rel="noreferrer">
+                          ⌘ &nbsp; Code
+                      </a>
+
+                      <a class="demo-link disabled" href="#contact">
+                          ↗ &nbsp; Live Demo
+                      </a>
+                  </div>
+              </div>
+
+          </article>
+          <article class="project-card">
+
+              <div class="project-image project-alphathlete">
+                  <span class="project-state">IN PROGRESS</span>
+
+                  <video class="project-media" controls preload="metadata"
+                        poster="images/alphathlete.jpg">
+                      <source src="videos/alphathlete-demo.mp4" type="video/mp4">
+                      Your browser does not support video playback.
+                  </video>
+              </div>
+
+              <div class="project-info">
+                  <h3>AlphaThlete — Athlete Competition Platform</h3>
+
+                  <p>
+                      A platform concept for athletes to record daily runs, cover
+                      territory, and compete on a public leaderboard. The public
+                      rankings are designed to give athletes visibility and help
+                      scouts and coaches discover emerging talent.
+                  </p>
+
+                  <div class="tags">
+                      <span>Sports Technology</span>
+                      <span>GPS Tracking</span>
+                      <span>Leaderboards</span>
+                      <span>Web App</span>
+                  </div>
+
+                  <div class="project-actions">
+                      <a class="code-link" href="https://github.com/" target="_blank" rel="noreferrer">
+                          ⌘ &nbsp; Code
+                      </a>
+
+                      <a class="demo-link disabled" href="#contact">
+                          ↗ &nbsp; Live Demo
+                      </a>
+                  </div>
+              </div>
+
+          </article>
+        </div>
+        <div class="projects-more"><a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noreferrer">View all projects on GitHub <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">MY DEVELOPMENT</p><h2>Education & <span>journey</span></h2><p class="section-lead">The foundation I'm building and the direction I'm working towards.</p></div>
+        <div class="journey-grid">
+          <div class="journey-panel"><span class="panel-label">EDUCATION</span><div class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">CURRENT</p><h3>Diploma / Course in Computer Science</h3><p>KOSHIN TTI</p><small>Jan 2026 – Present</small></div></div>
+          <div class="journey-panel"><span class="panel-label">CURRENT FOCUS</span><div class="focus-list"><div><span>01</span><p><b>Software development</b><small>Building useful web and programming projects.</small></p></div><div><span>02</span><p><b>Cybersecurity</b><small>Learning networking, Linux, and ethical security testing.</small></p></div><div><span>03</span><p><b>Professional growth</b><small>Improving problem-solving and collaboration skills.</small></p></div></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="achievements">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">MILESTONES</p>
+                <h2>Achievements & <span>Recognition</span></h2>
+                <p class="section-lead">
+                    Experiences and milestones that reflect my growth
+                    in technology and innovation.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="achievement-image">
+                          <img src="images/eldohub-certificate.jpg"
+                               alt="EldoHub Hackathon Participation Certificate">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-state">CERTIFICATE PENDING</span>
+
+                        <h3>EldoHub Hackathon Participant</h3>
+
+                        <p>
+                            Participated in a technology hackathon organized
+                            by EldoHub in Eldoret, Kenya, engaging in practical
+                            problem-solving, innovation and technology-driven
+                            collaboration.
+                        </p>
+
+                        <div class="tags">
+                            <span>Hackathon</span>
+                            <span>Innovation</span>
+                            <span>Teamwork</span>
+                            <span>Problem Solving</span>
+                        </div>
+
+                        <p><strong>November 2026 · Eldoret, Kenya</strong></p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or <span>opportunity?</span></h2><p class="contact-intro">I'm open to learning opportunities, collaborations, internships, and conversations about technology. Feel free to reach out.</p>
+          <div class="contact-details"><a href="mailto:your.email@example.com"><span>✉</span><div><small>EMAIL</small><b>kigenrutoo@gmail.com</b></div></a><a href="https://github.com/" target="_blank" rel="noreferrer"><span>⌘</span><div><small>GITHUB</small><b>https://github.com/Gadkigen</b></div></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>in</span><div><small>LINKEDIN</small><b>https://www.linkedin.com/in/kigen-gad-49371b3a9/</b></div></a></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send a message</h3><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about what you have in mind..." required></textarea>
+          <button class="btn btn-primary" type="submit">Prepare email <span>↗</span></button><p class="form-hint">This opens your email application with the message prepared. Replace the placeholder email address first.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">Gad<span>.</span></a><p>Learning, building, and making progress — one project at a time.</p><div class="footer-links"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> Gad Kigen. All rights reserved.</small></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
